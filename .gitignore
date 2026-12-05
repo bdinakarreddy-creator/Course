@@ -1,0 +1,6 @@
+*.p8
+*.pub
+airbnb/profiles.yml
+preset-instructions.md
+logs/
+airbnb/.user.yml
